@@ -1,0 +1,12 @@
+SITE SIMPLE (sans serveur) - projet d'apprentissage, points fictifs
+
+CONTENU
+index.html     le site (reglages du formulaire Google tout en haut du script)
+controle.json  votre fichier de controle : acces, messages, cadeaux
+videos/        les 38 videos
+thumbs/        les miniatures
+
+IMPORTANT
+- Ne testez pas en double-cliquant sur index.html : le site doit etre publie
+  (GitHub Pages) pour lire controle.json.
+- Suivez le "Guide 3" (document Claude) etape par etape.
